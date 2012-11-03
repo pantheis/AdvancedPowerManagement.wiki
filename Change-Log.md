@@ -13,7 +13,6 @@
 <br>Redesigned GUI for Charging Bench, the numbers now glow green and look to be in a display bar
 <br>General code cleanup
 <br>Added proper copyright headers to all source code files
-<br>Removed SHA256 hashing method from our Utils class. Why did I have this in there in the first place?
 <br>Fixed item tooltip display on clients connected to dedicated servers for the item link cards
 <br>Added Side restrictions in code. Shouldn't really matter, but best to be safe so the server doesn't try to run client GUI code
 <br>
