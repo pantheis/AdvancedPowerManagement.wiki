@@ -1,5 +1,5 @@
 Welcome to the ChargingBench wiki!
 
-[Change Log](https://github.com/pantheis/ChargingBench/wiki/Change-Log)
+[Change Log](https://github.com/pantheis/AdvancedPowerStation/wiki/Change-Log)
 <p>
-[Modpacks](https://github.com/pantheis/ChargingBench/wiki/Modpacks)
+[Modpacks](https://github.com/pantheis/AdvancedPowerStation/wiki/Modpacks)
