@@ -1,3 +1,6 @@
+**12/02/2012 1.1.41-IC2_1.109:**
+<br>Fixed critical bug where machines would not drop their contents (and probably not invalidate their TileEntities or remove themselves from the energy net) when broken. No other changes but this is a highly recommended update
+
 **11/25/2012 1.1.40-IC2_1.109:**
 <br>Updated codebase for Minecraft 1.4.5, MCP 7.21, Minecraft Forge 6.4.0.394, Industrial Craft 2. 1.109 beta
 <br>Battery Station now has two operating modes, accept always and only when needed. In the accept always mode it immediately moves items placed in the input slot into the main discharge area. In the only when needed mode, it will hold an item placed in the input slot until it's actually needed to maintain the EU output rate. This allows the Battery Station to place restrictions on automation systems on how many items it will accept and allows smarter automation systems to detect when the Battery Station needs an additional item sent to it.
