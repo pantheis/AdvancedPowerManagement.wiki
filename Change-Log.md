@@ -1,3 +1,6 @@
+**12/05/2012 1.1.42-IC2_1.109:**
+<br>Actually fixed critical bug listed fixed in 1.1.41. Turns out this only happened with Forge 6.4.1.409 and higher. This version works with the newest Forge versions without any known issues.
+
 **12/02/2012 1.1.41-IC2_1.109:**
 <br>Fixed critical bug where machines would not drop their contents (and probably not invalidate their TileEntities or remove themselves from the energy net) when broken. No other changes but this is a highly recommended update
 
