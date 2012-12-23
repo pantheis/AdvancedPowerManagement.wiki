@@ -1,3 +1,6 @@
+**12/22/2012 1.1.55-IC2_1.112:**
+<br>Straight port to Minecraft 1.4.6, IC2 1.112, Forge 6.5.0.471
+
 **12/05/2012 1.1.42-IC2_1.109:**
 <br>Actually fixed critical bug listed fixed in 1.1.41. Turns out this only happened with Forge 6.4.1.409 and higher. This version works with the newest Forge versions without any known issues.
 
