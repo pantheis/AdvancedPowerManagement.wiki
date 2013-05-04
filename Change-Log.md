@@ -1,3 +1,7 @@
+**05/02/2013 1.1.65-IC2-1.115:**
+<br>Ported to Minecraft 1.5.1, IC2 1.115.304, Forge 7.7.1.666 and up. Tested with Minecraft 1.5.2 and Forge 7.8.0.684 as well.
+<br>Added the Adjustable Transformer.
+
 **12/22/2012 1.1.55-IC2_1.112:**
 <br>Straight port to Minecraft 1.4.6, IC2 1.112, Forge 6.5.0.471
 
