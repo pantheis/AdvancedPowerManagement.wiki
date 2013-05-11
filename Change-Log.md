@@ -1,7 +1,10 @@
 **05/11/2013 1.1.68-IC2-1.115:**
 <br>Improved average tracker response time when EU rate drops to zero or a trickle.
+
 <br>Charging Bench GUI updated with four new display items: redstone power state, average EU input per tick, total EU required to charge current items, and estimated time required to finish charging (ETC). The last two take into account the effects of overclockers, and the ETC will consider the average EU input if the bench's stored energy is insufficient to complete the charging operation!
+
 <br>Adjustable Transformer block textures updated. Output sides now switch textures based on output packet size and show a single dot of the appropriate color. Input sides have four dots, one for each voltage level.
+
 <br>Miscellaneous code improvements and minor fixes.
 
 **05/02/2013 1.1.65-IC2-1.115:**
