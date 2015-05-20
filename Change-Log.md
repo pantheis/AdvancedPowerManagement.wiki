@@ -1,3 +1,7 @@
+**05/19/2015:**<br>
+Updated LICENSE.TXT.<br>
+APM source and binaries are now licensed retroactively under Creative Comments BY-NC-SA 4.0.
+
 **05/11/2013 1.1.68-IC2-1.115:**<br>
 Improved average tracker response time when EU rate drops to zero or a trickle.
 
